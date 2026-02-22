@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: busy-golick-158369c3f4-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: busy-golick-158369c3f4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
